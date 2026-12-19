@@ -4,7 +4,7 @@ Entry for the Make Fun bounty **"Make the best flight game"**
 (slug `best-flight-game-20261219-1200`, reward **$100**,
 deadline **20 December 2026, 19:00 WIB**).
 
-Submission ID: _pending — the coordinator fills this in after submitting._
+Submission ID: `01a28e45-571a-76ae-87bd-77dd3ab8c8a1`
 
 ## The game
 
