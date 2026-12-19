@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunwing Archipelago — thread the golden rings</title>
+<meta name="description" content="A complete browser flight game: six golden rings over coast, river, fields and snow peaks, then land on runway 18. Keyboard and mouse, no downloads.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23ffc21f' stroke-width='7'/%3E%3Cpath d='M8 38 L56 26 L38 34 L34 46 L28 36 Z' fill='%23d64541'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #0a2438; overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif; }
+  body { display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(120% 120% at 50% 0%, #174a6e 0%, #0a2438 70%); }
+  canvas { display: block; border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(160,220,245,.25);
+    cursor: crosshair; touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720" aria-label="Sunwing Archipelago flight game"></canvas>
+<script src="src/world.js"></script>
+<script src="src/flight.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/missions.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
